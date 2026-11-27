@@ -1,0 +1,10 @@
+Measure
+Copyright 2026 Harshal Deshpande
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It depends on third-party packages, each under its own license, including:
+- Flutter, camera, sensors_plus, vector_math (BSD 3-Clause)
+- arkit_plugin (MIT)
+- ARCore SDK for Android (ARCore Additional Terms of Service,
+  https://developers.google.com/ar/develop/terms)
