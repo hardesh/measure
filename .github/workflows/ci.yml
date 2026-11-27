@@ -12,6 +12,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: subosito/flutter-action@v2
         with:
+          # Same version the app is developed with. Newer Flutter moves Material
+          # into the separate material_ui package, which needs a migration.
+          flutter-version: 3.47.9
           channel: stable
           cache: true
       - run: flutter pub get
