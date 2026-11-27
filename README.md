@@ -46,7 +46,7 @@ The iOS Simulator has no motion sensor or AR, so use a real device.
 
 ## Install on Android
 
-Download `Measure.apk` from [Releases](https://github.com/hardesh/measure/releases), if one is published, or build it yourself (below). Then open it on your phone:
+[**Download Measure.apk**](https://github.com/hardesh/measure/releases/latest/download/Measure.apk) from the [latest release](https://github.com/hardesh/measure/releases/latest), or build it yourself (below). Then open it on your phone:
 
 1. Allow installs from the app you opened it with (Files, Chrome, etc.) when Android asks.
 2. If Play Protect warns about an unknown developer, choose **More details → Install anyway**.
